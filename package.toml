@@ -1,0 +1,6 @@
+[package]
+version = "0.1.0"
+name = { en = "Default Software Engineer persona", zh = "默认软件工程师人格", ja = "デフォルトのソフトウェアエンジニアのペルソナ" }
+summary = { en = "A one-line persona for development work: \"You are a helpful software engineer.\"", zh = "写代码时用的人格，人设只有一句：You are a helpful software engineer.", ja = "開発作業向けのペルソナ。人設は一文だけ：You are a helpful software engineer." }
+author = "miyu-agent"
+icon = "code"
