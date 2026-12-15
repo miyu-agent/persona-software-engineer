@@ -31,6 +31,6 @@ miyu config set persona.default software-engineer
 | File | Content |
 |---|---|
 | `personas/software-engineer/prompts/persona.md` | The persona text: the sentence above, with no trailing newline |
-| `personas/software-engineer/persona.toml` | The name and a one-line description |
+| `personas/software-engineer/persona.toml` | The name, a one-line description, and permission for subagents to use it |
 
-The package has no example dialogs, reminder phrases or avatar. The AI cannot choose this persona for subagents.
+The package has no example dialogs, reminder phrases or avatar. The AI can choose this persona for subagents.

@@ -1,3 +1,4 @@
 [persona]
 name = { zh = "默认软件工程师", en = "Default Software Engineer", ja = "デフォルトのソフトウェアエンジニア" }
 summary = { zh = "只有一句身份说明的开发用人格", en = "A development persona with a single line of identity", ja = "身元を一文だけ書いた開発用のペルソナ" }
+subagent = true

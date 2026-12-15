@@ -31,6 +31,6 @@ miyu config set persona.default software-engineer
 | 文件 | 内容 |
 |---|---|
 | `personas/software-engineer/prompts/persona.md` | 人设，只有上面那一句，末尾没有换行 |
-| `personas/software-engineer/persona.toml` | 名字和一句简单描述 |
+| `personas/software-engineer/persona.toml` | 名字、一句简单描述，并允许子代理使用 |
 
-这个包不带示范对话、人设提醒短语和头像。AI 派子代理时不能选择这个人格。
+这个包不带示范对话、人设提醒短语和头像。AI 派子代理时可以选择这个人格。
